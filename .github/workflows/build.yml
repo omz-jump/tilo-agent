@@ -24,14 +24,14 @@ jobs:
         run: gradle assembleDebug --no-daemon --stacktrace
       - name: Prepare APK
         run: |
-          cp app/build/outputs/apk/debug/app-debug.apk Tilo-v4.0.apk
-          ls -lh Tilo-v4.0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk Tilo-v5.0.apk
+          ls -lh Tilo-v5.0.apk
       - uses: actions/upload-artifact@v4
-        with: { name: Tilo-APK-v4, path: Tilo-v4.0.apk }
+        with: { name: Tilo-APK-v5, path: Tilo-v5.0.apk }
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v4.0
-          name: Tilo v4.0
-          body: "Tilo v4.0 — refonte visuelle Aura : thème clair en verre dépoli par défaut, palette turquoise et moutarde, top bar et composer en Liquid Glass, bulles et cartes redessinées, typographie éditoriale. Agent outillé : image, recherche, fichiers, plan, revue de code."
-          files: Tilo-v4.0.apk
+          tag_name: v5.0
+          name: Tilo v5.0
+          body: "Tilo v5.0 — design Aurora : fond aurora animé, verre biseauté avec reflets et halos colorés, mascotte flottante avec ombre de contact et poussière lumineuse, titre éditorial dégradé, pilule de statut, mode compact, composer flottant 58 px. Agent outillé : image, recherche, fichiers, plan, revue de code."
+          files: Tilo-v5.0.apk
