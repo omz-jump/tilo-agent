@@ -24,14 +24,14 @@ jobs:
         run: gradle assembleDebug --no-daemon --stacktrace
       - name: Prepare APK
         run: |
-          cp app/build/outputs/apk/debug/app-debug.apk Tilo-v3.0.apk
-          ls -lh Tilo-v3.0.apk
+          cp app/build/outputs/apk/debug/app-debug.apk Tilo-v4.0.apk
+          ls -lh Tilo-v4.0.apk
       - uses: actions/upload-artifact@v4
-        with: { name: Tilo-APK-v3, path: Tilo-v3.0.apk }
+        with: { name: Tilo-APK-v4, path: Tilo-v4.0.apk }
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.0
-          name: Tilo v3.0
-          body: "Tilo v3.0 — moteur d agent : génération d images réelle, recherche, résumé de fichiers, extraction de tableaux, plans, revue de code, calcul. Interface minimaliste animée, modes, streaming, historique, thèmes."
-          files: Tilo-v3.0.apk
+          tag_name: v4.0
+          name: Tilo v4.0
+          body: "Tilo v4.0 — refonte visuelle Aura : thème clair en verre dépoli par défaut, palette turquoise et moutarde, top bar et composer en Liquid Glass, bulles et cartes redessinées, typographie éditoriale. Agent outillé : image, recherche, fichiers, plan, revue de code."
+          files: Tilo-v4.0.apk
